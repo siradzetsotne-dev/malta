@@ -582,7 +582,7 @@ main{
   }
 
   100% {
-    transform: translate(-2000px);
+    transform: translate(-10000px);
   }
 }
 .sliders {
@@ -590,7 +590,7 @@ main{
 }
 
 .slider {
-  animation: slidingCards 15s infinite linear;
+  animation: slidingCards 50s infinite linear;
 }
 
 
@@ -599,6 +599,8 @@ main{
 @media (max-width: 1262px) {
 
     .call{
+        display: flex;
+        flex-direction: column;
         .btns1{
             gap: 8px;
             a{
